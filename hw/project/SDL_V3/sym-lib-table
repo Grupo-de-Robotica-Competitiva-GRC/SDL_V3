@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Arduino_nano")(type "KiCad")(uri "${KIPRJMOD}/Arduino_nano.kicad_sym")(options "")(descr ""))
+  (lib (name "ARDUINO_NANO")(type "KiCad")(uri "C:/Users/GRC/projetos/SDL V3/libs/ARDUINO_NANO/ARDUINO_NANO.kicad_sym")(options "")(descr ""))
+)

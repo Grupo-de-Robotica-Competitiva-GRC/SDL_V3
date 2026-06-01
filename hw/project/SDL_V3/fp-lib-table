@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "ARDUINO_NANO")(type "KiCad")(uri "C:/Users/GRC/projetos/SDL V3/libs/ARDUINO_NANO.pretty")(options "")(descr ""))
+)

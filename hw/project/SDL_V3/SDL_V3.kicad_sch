@@ -1,0 +1,21 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "fb3f06d6-761d-47c0-a94b-e92ee0081018")
+	(paper "A4")
+	(title_block
+		(title "Schematic SDL V3")
+		(date "2026-06-01")
+		(rev "0")
+		(company "Grupo de Robótica Competitiva")
+		(comment 1 "Projetista: Kauê Lucas Nascimento da Silva")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
